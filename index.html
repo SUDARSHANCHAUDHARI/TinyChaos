@@ -8,6 +8,8 @@
       content="TinyChaos is a collection of 21 playful interactive web experiments about everyday objects with terrible attitudes."
     >
     <meta name="theme-color" content="#15152a">
+    <!-- Cards set --card-accent via inline style attributes, so style-src needs 'unsafe-inline'. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>TinyChaos — 21 Interactive Experiments</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
