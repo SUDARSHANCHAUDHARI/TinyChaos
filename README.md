@@ -6,7 +6,7 @@
 
 TinyChaos is the main gallery for 21 standalone interactive web experiments. Each project takes a familiar object or interface and gives it an inconvenient personality. The gallery adds search, filtering, sorting, random selection, collection statistics, and direct links without changing or combining any project.
 
-**Live gallery:** [tinychaos.toy.sudarshantechlabs.com](https://tinychaos.toy.sudarshantechlabs.com/) · [GitHub Pages fallback](https://sudarshanchaudhari.github.io/TinyChaos/)<br>
+**Live gallery:** [tinychaos-toy.sudarshantechlabs.com](https://tinychaos-toy.sudarshantechlabs.com/) · [GitHub Pages fallback](https://sudarshanchaudhari.github.io/TinyChaos/)<br>
 **Source repository:** [github.com/SUDARSHANCHAUDHARI/TinyChaos](https://github.com/SUDARSHANCHAUDHARI/TinyChaos)
 
 ## Table of Contents
@@ -27,27 +27,27 @@ TinyChaos is the main gallery for 21 standalone interactive web experiments. Eac
 
 | # | Project | Live demo | Source |
 |---:|---|---|---|
-| 1 | Impossible Light Bulb | [Open demo](https://impossiblelightbulb.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ImpossibleLightBulb) |
-| 2 | Runaway Button | [Open demo](https://runawaybutton.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/RunawayButton) |
-| 3 | Shy Doorbell | [Open demo](https://shydoorbell.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ShyDoorbell) |
-| 4 | Snooze Escape | [Open demo](https://snoozeescape.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/SnoozeEscape) |
-| 5 | Brew Later | [Open demo](https://brewlater.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/BrewLater) |
-| 6 | Trash Dash | [Open demo](https://trashdash.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/TrashDash) |
-| 7 | Mood Switch | [Open demo](https://moodswitch.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/MoodSwitch) |
-| 8 | Fridge Patrol | [Open demo](https://fridgepatrol.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/FridgePatrol) |
-| 9 | Cookie Guard | [Open demo](https://cookieguard.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/CookieGuard) |
-| 10 | Five More Minutes | [Open demo](https://fivemoreminutes.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/FiveMoreMinutes) |
-| 11 | Window Wars | [Open demo](https://windowwars.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/WindowWars) |
-| 12 | Login Chase | [Open demo](https://loginchase.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/LoginChase) |
-| 13 | Elevator Drama | [Open demo](https://elevatordrama.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ElevatorDrama) |
-| 14 | Paper Monster | [Open demo](https://papermonster.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/PaperMonster) |
-| 15 | Drama Plant | [Open demo](https://dramaplant.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/DramaPlant) |
-| 16 | Dismiss Me Not | [Open demo](https://dismissmenot.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/DismissMeNot) |
-| 17 | Umbrella Problems | [Open demo](https://umbrellaproblems.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/UmbrellaProblems) |
-| 18 | Shy Mirror | [Open demo](https://shymirror.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ShyMirror) |
-| 19 | Keyception | [Open demo](https://keyception.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/Keyception) |
-| 20 | Volume War | [Open demo](https://volumewar.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/VolumeWar) |
-| 21 | The Last Slice | [Open demo](https://thelastslice.toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/TheLastSlice) |
+| 1 | Impossible Light Bulb | [Open demo](https://impossiblelightbulb-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ImpossibleLightBulb) |
+| 2 | Runaway Button | [Open demo](https://runawaybutton-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/RunawayButton) |
+| 3 | Shy Doorbell | [Open demo](https://shydoorbell-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ShyDoorbell) |
+| 4 | Snooze Escape | [Open demo](https://snoozeescape-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/SnoozeEscape) |
+| 5 | Brew Later | [Open demo](https://brewlater-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/BrewLater) |
+| 6 | Trash Dash | [Open demo](https://trashdash-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/TrashDash) |
+| 7 | Mood Switch | [Open demo](https://moodswitch-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/MoodSwitch) |
+| 8 | Fridge Patrol | [Open demo](https://fridgepatrol-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/FridgePatrol) |
+| 9 | Cookie Guard | [Open demo](https://cookieguard-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/CookieGuard) |
+| 10 | Five More Minutes | [Open demo](https://fivemoreminutes-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/FiveMoreMinutes) |
+| 11 | Window Wars | [Open demo](https://windowwars-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/WindowWars) |
+| 12 | Login Chase | [Open demo](https://loginchase-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/LoginChase) |
+| 13 | Elevator Drama | [Open demo](https://elevatordrama-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ElevatorDrama) |
+| 14 | Paper Monster | [Open demo](https://papermonster-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/PaperMonster) |
+| 15 | Drama Plant | [Open demo](https://dramaplant-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/DramaPlant) |
+| 16 | Dismiss Me Not | [Open demo](https://dismissmenot-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/DismissMeNot) |
+| 17 | Umbrella Problems | [Open demo](https://umbrellaproblems-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/UmbrellaProblems) |
+| 18 | Shy Mirror | [Open demo](https://shymirror-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/ShyMirror) |
+| 19 | Keyception | [Open demo](https://keyception-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/Keyception) |
+| 20 | Volume War | [Open demo](https://volumewar-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/VolumeWar) |
+| 21 | The Last Slice | [Open demo](https://thelastslice-toy.sudarshantechlabs.com/) | [Repository](https://github.com/SUDARSHANCHAUDHARI/TheLastSlice) |
 
 ## Gallery features
 
@@ -129,9 +129,9 @@ The workflow at `.github/workflows/deploy-pages.yml` deploys the parent gallery 
 2. Under **Build and deployment**, select **GitHub Actions** as the source.
 3. Push to `main`, or open **Actions → Deploy TinyChaos to GitHub Pages → Run workflow**.
 4. Wait for the `github-pages` environment deployment to finish.
-5. Visit the canonical gallery at [https://tinychaos.toy.sudarshantechlabs.com/](https://tinychaos.toy.sudarshantechlabs.com/), or use [the GitHub Pages fallback](https://sudarshanchaudhari.github.io/TinyChaos/).
+5. Visit the canonical gallery at [https://tinychaos-toy.sudarshantechlabs.com/](https://tinychaos-toy.sudarshantechlabs.com/), or use [the GitHub Pages fallback](https://sudarshanchaudhari.github.io/TinyChaos/).
 
-The workflow requests a strict recursive checkout of the public submodules, then publishes only `index.html`, `style.css`, `script.js`, `projects.json`, and gallery assets. The canonical child demo pattern is `https://<lowercase-repository>.toy.sudarshantechlabs.com/`; each GitHub Pages URL remains a fallback. No submodule token is required.
+The workflow requests a strict recursive checkout of the public submodules, then publishes only `index.html`, `style.css`, `script.js`, `projects.json`, and gallery assets. The canonical child demo pattern is `https://<lowercase-repository>-toy.sudarshantechlabs.com/`; each GitHub Pages URL remains a fallback. No submodule token is required.
 
 ## Accessibility
 
