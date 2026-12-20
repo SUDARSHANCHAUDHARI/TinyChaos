@@ -11,7 +11,7 @@
     "interaction": "Pull",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://impossiblelightbulb.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://impossiblelightbulb-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/ImpossibleLightBulb"
   },
   {
@@ -26,7 +26,7 @@
     "interaction": "Click",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://runawaybutton.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://runawaybutton-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/RunawayButton"
   },
   {
@@ -41,7 +41,7 @@
     "interaction": "Click",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://shydoorbell.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://shydoorbell-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/ShyDoorbell"
   },
   {
@@ -56,7 +56,7 @@
     "interaction": "Click",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://snoozeescape.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://snoozeescape-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/SnoozeEscape"
   },
   {
@@ -71,7 +71,7 @@
     "interaction": "Click",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://brewlater.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://brewlater-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/BrewLater"
   },
   {
@@ -86,7 +86,7 @@
     "interaction": "Drag",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://trashdash.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://trashdash-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/TrashDash"
   },
   {
@@ -101,7 +101,7 @@
     "interaction": "Switch",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://moodswitch.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://moodswitch-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/MoodSwitch"
   },
   {
@@ -116,7 +116,7 @@
     "interaction": "Open",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://fridgepatrol.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://fridgepatrol-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/FridgePatrol"
   },
   {
@@ -131,7 +131,7 @@
     "interaction": "Drag",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://cookieguard.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://cookieguard-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/CookieGuard"
   },
   {
@@ -146,7 +146,7 @@
     "interaction": "Click",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://fivemoreminutes.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://fivemoreminutes-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/FiveMoreMinutes"
   },
   {
@@ -161,7 +161,7 @@
     "interaction": "Drag",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://windowwars.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://windowwars-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/WindowWars"
   },
   {
@@ -176,7 +176,7 @@
     "interaction": "Click",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://loginchase.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://loginchase-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/LoginChase"
   },
   {
@@ -191,7 +191,7 @@
     "interaction": "Select",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://elevatordrama.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://elevatordrama-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/ElevatorDrama"
   },
   {
@@ -206,7 +206,7 @@
     "interaction": "Click",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://papermonster.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://papermonster-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/PaperMonster"
   },
   {
@@ -221,7 +221,7 @@
     "interaction": "Drag",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://dramaplant.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://dramaplant-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/DramaPlant"
   },
   {
@@ -236,7 +236,7 @@
     "interaction": "Click",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://dismissmenot.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://dismissmenot-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/DismissMeNot"
   },
   {
@@ -251,7 +251,7 @@
     "interaction": "Open",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://umbrellaproblems.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://umbrellaproblems-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/UmbrellaProblems"
   },
   {
@@ -266,7 +266,7 @@
     "interaction": "Pointer",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://shymirror.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://shymirror-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/ShyMirror"
   },
   {
@@ -281,7 +281,7 @@
     "interaction": "Drag",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://keyception.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://keyception-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/Keyception"
   },
   {
@@ -296,7 +296,7 @@
     "interaction": "Slider",
     "featured": false,
     "status": "Complete",
-    "demoUrl": "https://volumewar.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://volumewar-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/VolumeWar"
   },
   {
@@ -311,7 +311,7 @@
     "interaction": "Drag",
     "featured": true,
     "status": "Complete",
-    "demoUrl": "https://thelastslice.toy.sudarshantechlabs.com/",
+    "demoUrl": "https://thelastslice-toy.sudarshantechlabs.com/",
     "repositoryUrl": "https://github.com/SUDARSHANCHAUDHARI/TheLastSlice"
   }
 ]

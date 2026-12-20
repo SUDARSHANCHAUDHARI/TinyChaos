@@ -1,7 +1,8 @@
 "use strict";
 
 const GITHUB_USERNAME = "SUDARSHANCHAUDHARI";
-const CUSTOM_DOMAIN_SUFFIX = "toy.sudarshantechlabs.com";
+// Each demo is served at https://<repository lowercase>-toy.sudarshantechlabs.com/.
+const CUSTOM_DOMAIN_SUFFIX = "-toy.sudarshantechlabs.com";
 const VALID_CATEGORIES = new Set([
   "Interface",
   "Objects",
@@ -38,7 +39,7 @@ const EXPECTED_REPOSITORIES = new Set([
 ]);
 
 function customDemoUrl(repository) {
-  return `https://${repository.toLowerCase()}.${CUSTOM_DOMAIN_SUFFIX}/`;
+  return `https://${repository.toLowerCase()}${CUSTOM_DOMAIN_SUFFIX}/`;
 }
 
 // Kept in this file so the catalogue also works when index.html is opened via file://.
