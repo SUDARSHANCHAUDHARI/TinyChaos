@@ -1,7 +1,7 @@
 "use strict";
 
 const GITHUB_USERNAME = "SUDARSHANCHAUDHARI";
-const CUSTOM_DOMAIN_SUFFIX = "sudarshantechlabs.com";
+const CUSTOM_DOMAIN_SUFFIX = "toy.sudarshantechlabs.com";
 const VALID_CATEGORIES = new Set([
   "Interface",
   "Objects",
